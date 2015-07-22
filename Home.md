@@ -40,6 +40,6 @@ Currently, `harold` is developed by Ilhan Polat. You can use
 
   - the [Github repository issues page](https://github.com/ilayn/harold/issues)
   - send an email to `harold.of.python` username for a Gmail address 
-  + drop a line in the [Gitter chat room for `harold`](https://gitter.im/ilayn/harold)
+  + drop a line in the Gitter chat room : [![Join the chat at https://gitter.im/ilayn/harold](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ilayn/harold?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 for suggestions/corrections/questions.  
