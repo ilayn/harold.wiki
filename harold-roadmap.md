@@ -4,7 +4,7 @@ Long term goals
 ===============
 
  - [ ] The LMI based analysis and synthesis (mainly for Hinf problems) require a convenient SDP solver and a parser. Both     seem to not exist at the level control users can utilize. Either inhouse or some combination of CVX and Yalmip-like tool needed.
- - [ ] I have already contacted the authors of HIFOO and they don't wish to change the license. Hence a code translation or a code lookup will be possible. Instead I can commit to this type of work but that would cost a lot of time. A helping hand is surely needed.
+ - [ ] I have already contacted the authors of HIFOO and they don't wish to change the license. Hence a code translation or a code lookup will **not** be possible. Instead I can commit to this type of work myself but that would cost a lot of time. A helping hand is surely needed.
  - [ ] The Bokeh-based interactive plots are needed but the required technical debt looks a bit too much per plot. Maybe a submodule is a better idea. Especially panels that show many plots at once to reduce the design effort seems necessary.
 
 Medium term goals
