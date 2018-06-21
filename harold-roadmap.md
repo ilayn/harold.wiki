@@ -25,7 +25,7 @@ Short term goals
     - [ ] Band pass filters
     - [ ] Notch filters
     - [ ] Inverse notch filters 
-    - [x] PID (series, interacting, noninteracting, probably following Åstrom & Hädgglun)
+    - [x] PID (series, interacting, noninteracting, probably following Åstrom & Hägglund)
     - [ ] Lead/Lag filters
  - [ ] Run through the whole docstrings for typos, mistakes and add doctests to TravisCI
  - [ ] I have also contacted Amit Pandey and he generously gave the matlab code for the full Pole Placement solution. But translation needs a bit of work. It has to be finished at some point. Maybe I can push it to SciPy or `python-control` instead for a more general audience.
